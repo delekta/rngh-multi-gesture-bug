@@ -6,9 +6,11 @@ On iOS new architecture (Fabric), a parent `Gesture.Pan()` composed `simultaneou
 
 ## Demo
 
-| Fabric (buggy) | After patch / Paper |
-| --- | --- |
-| <video src="docs/new-arch.MP4" width="250" /> | <video src="docs/old-arch.MP4" width="250" /> |
+| Fabric (buggy) | Paper (expected) |
+| :---: | :---: |
+| [![New architecture — click to play video](docs/new-arch-poster.png)](docs/new-arch.MP4) | [![Old architecture — click to play video](docs/old-arch-poster.png)](docs/old-arch.MP4) |
+
+_Click a screenshot to open the full screen recording (GitHub does not allow inline `<video>` in READMEs)._
 
 On Fabric, the top-of-screen label flips to `parent pan: ACTIVE` and the red box slides as you scroll. With the patch (or on the old architecture) the label stays `idle` and the red box does not move.
 
