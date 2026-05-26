@@ -67,7 +67,6 @@ export default function App() {
       <GestureDetector gesture={parentPan}>
         <View style={{ flex: 1, marginTop: 80 }}>
           <GestureDetector gesture={memberListNative}>
-            <View style={{ flex: 1 }} collapsable={false}>
               <ScrollView collapsable={false}>
                 {Array.from({ length: 50 }).map((_, i) => (
                   <View
@@ -83,7 +82,6 @@ export default function App() {
                   </View>
                 ))}
               </ScrollView>
-            </View>
           </GestureDetector>
         </View>
       </GestureDetector>
