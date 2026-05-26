@@ -8,7 +8,7 @@ On iOS new architecture (Fabric), a parent `Gesture.Pan()` composed `simultaneou
 
 | Fabric (buggy) | After patch / Paper |
 | --- | --- |
-| ![Fabric buggy](docs/new-arch.MP4) | ![Old arch](docs/old-arch.MP4) |
+| <video src="docs/new-arch.MP4" width="250" /> | <video src="docs/old-arch.MP4" width="250" /> |
 
 On Fabric, the top-of-screen label flips to `parent pan: ACTIVE` and the red box slides as you scroll. With the patch (or on the old architecture) the label stays `idle` and the red box does not move.
 
